@@ -102,5 +102,22 @@ shell:
 	python manage.py shell
 ```
 
-...
+# PostgreSQL
+
+install: ```pip install psycopg2```
+
+update settings.py:
+```
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql_psycopg2',
+        'NAME': 'meu_projeto_db',
+        'USER': 'meu_projeto_db_user',
+        'PASSWORD': 'nR9f9tw+sk5yLvROCQodPLqbyAdPKReal41FKvLB/qE=',
+        'HOST': 'localhost',
+        'PORT': '5432',
+    }
+}
+```
+
 
