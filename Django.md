@@ -1,7 +1,6 @@
-# Environment
+# Ambiente Dev
 
 ### python install
-
 mac: ```vêm de fábrica.```  
 linux: ```???```
 
@@ -10,8 +9,12 @@ mac: ```sudo easy_install pip```
 linux: ```???```
 
 ### virtualenv install
-mac: ```sudo pip install  virtuale```  
+mac: ```sudo pip install  virtualenv```  
 linux: ```???```
+
+### comandos PIP
+Checar dependencias instaladas: ```pip freeze```  
+Arquivo de listagem de dependencias: ```requirements.txt``` 
 
 # Primeiro Projeto
 
@@ -51,12 +54,53 @@ STATIC_ROOT = os.path.join(BASE_DIR,'static')
 ```
 INSTALLED_APPS = [
     ...
-    'core',
+    'nome_do_modulo',
 ]
 ```
 
-* ...
+* Criar o primeiro usuario (root):  
+```python manage.py createsuperuser```
+
+* Colocar no inicio de todo Model: ```# coding: utf-8```
+
+* Após criar um model, migrar:  
+```python manage.py makemigrations```  
+```python manage.py migrate``` (novamente)
 
 
+# Sobre URLs
 
+sample_project/urls.py
+
+Lembretes em regex:  
+```
+^  para inicio do texto
+$  para o final do texto
+\d para um digito
++  item anterior deve ser repetido ao menos uma vez
+() capturar parte do padrao
+```
+
+# Atalhos para o manage.py
+
+Criar o arquivo ```Makefile``` na mesma pasta do manage.py  
+Exemplo de uso: ```make run```
+
+Exemplo básico do arquivo:
+```
+clean:
+	find . -name "*.pyc" -exec rm -rf {} \;
+run:
+	python manage.py runserver 0.0.0.0:8000
+migrate:
+	python manage.py migrate
+migrations:
+	python manage.py makemigrations
+user:
+	python manage.py createsuperuser
+shell:
+	python manage.py shell
+```
+
+...
 
