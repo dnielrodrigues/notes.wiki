@@ -2,15 +2,19 @@
 
 ### python install
 mac: ```vêm de fábrica.```  
-linux: ```???```
+linux: ```sudo apt-get install python```
 
 ### pip install
 mac: ```sudo easy_install pip```  
-linux: ```???```
+linux:  
+```
+sudo apt-get install python-pip
+sudo apt-get install build-essential libssl-dev libffi-dev python-dev
+```
 
 ### virtualenv install
 mac: ```sudo pip install  virtualenv```  
-linux: ```???```
+linux: ```sudo apt-get install python-venv```
 
 ### comandos PIP
 Checar dependencias instaladas: ```pip freeze```  
