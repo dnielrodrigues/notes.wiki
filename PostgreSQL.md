@@ -57,5 +57,5 @@ Get all schemes in a database: ```select schema_name from information_schema.sch
 
 # Links Úteis
 
-[psql terminal](https://pt.wikibooks.org/wiki/PostgreSQL_Pr%C3%A1tico/Ferramentas/psql)
+<https://pt.wikibooks.org/wiki/PostgreSQL_Pr%C3%A1tico/Ferramentas/psql>
 
