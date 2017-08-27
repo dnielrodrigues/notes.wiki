@@ -59,5 +59,9 @@ Get all schemes in a database: ```select schema_name from information_schema.sch
 
 # Links Úteis
 
+Terminal:  
 <https://pt.wikibooks.org/wiki/PostgreSQL_Pr%C3%A1tico/Ferramentas/psql>
+
+Config SETs:  
+<https://www.postgresql.org/docs/9.1/static/sql-set.html>
 
