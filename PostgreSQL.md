@@ -24,15 +24,21 @@ Enter Homestead postgre: ```psql -h 192.168.33.10 -U postgres -W``` pass: secret
 
 # Postgre Console Commands
 
-Listar os bancos de dados: ```\l```
+List databases: ```\l```
 
-Listar tabelas do banco: ```\d```
+Go to database: ```\c database_name```
 
-Ir para outro banco: ```\c```
+List schemas: ```\dn```
 
-Setar esquema: ```SET search_path = scheme_name_1, scheme_name_2;```
+Set schema: ```SET search_path = scheme_name_1, scheme_name_2;```
+
+List tables: ```\d```
 
 Get information about user logged and currently database: ```\conninfo```
+
+Delete schema: ```DROP schema scheme_name CASCADE;```
+
+Create schema: ```CREATE SCHEMA schema_name;```
 
 # File config
 
@@ -53,11 +59,7 @@ host    all             all             ::1/128                 trust
 
 On CentOS : /var/lib/pgsql/data/pg_hba.conf
 
-# Useful Queries
-
-Get all schemes in a database: ```select schema_name from information_schema.schemata order by schema_name;```
-
-# Links Úteis
+# Usefull Links
 
 Terminal:  
 <https://pt.wikibooks.org/wiki/PostgreSQL_Pr%C3%A1tico/Ferramentas/psql>
