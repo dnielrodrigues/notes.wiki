@@ -30,6 +30,8 @@ Listar tabelas do banco: ```\d```
 
 Ir para outro banco: ```\c```
 
+Setar esquema: ```SET search_path = scheme_name_1, scheme_name_2;```
+
 Get information about user logged and currently database: ```\conninfo```
 
 # File config
