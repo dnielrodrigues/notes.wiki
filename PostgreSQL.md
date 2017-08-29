@@ -67,3 +67,12 @@ Terminal:
 Config SETs:  
 <https://www.postgresql.org/docs/9.1/static/sql-set.html>
 
+# Basic Queries
+
+```
+INSERT INTO schema_name.table_name(name,price) VALUES ('iphone',289.54);
+```
+
+```
+UPDATE schema_name.table_name SET name='iphone', price=389.65 WHERE id=666;
+```
