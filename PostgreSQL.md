@@ -76,3 +76,21 @@ INSERT INTO schema_name.table_name(name,price) VALUES ('iphone',289.54);
 ```
 UPDATE schema_name.table_name SET name='iphone', price=389.65 WHERE id=666;
 ```
+
+# Secure Backup
+
+```
+pg_dump
+    --host rds.host_name.com.br
+    --port 5432
+    --username "password"
+    --no-password
+    --format plain
+    --no-owner
+    --inserts
+    --column-inserts0
+    --verbose
+    --file "/path/to/file.sql"
+    --schema "scheme_name" "database_name"
+```
+
