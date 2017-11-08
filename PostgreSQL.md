@@ -70,6 +70,10 @@ Config SETs:
 # Basic Queries
 
 ```
+ALTER SEQUENCE schema_name.table_name_id_seq RESTART WITH 1;
+```
+
+```
 INSERT INTO schema_name.table_name(name,price) VALUES ('iphone',289.54);
 ```
 
