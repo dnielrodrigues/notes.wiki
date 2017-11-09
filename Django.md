@@ -124,4 +124,14 @@ DATABASES = {
 }
 ```
 
+# Links Úteis
+
+- Django com postgre, nginx e gunicorn:  
+https://www.digitalocean.com/community/tutorials/how-to-set-up-django-with-postgres-nginx-and-gunicorn-on-ubuntu-16-04
+
+- Sincronizar models para banco legado:  
+https://docs.djangoproject.com/pt-br/1.11/howto/legacy-databases/
+
+
+
 
