@@ -8,37 +8,30 @@ Default Password: ```572600```
 
 # Shell Console Commands
 
-Log into postgre special unix account: ```sudo -i -u postgres```
-
-Enter postgre console (always in the postgre unix user): ```psql```
-
-Enter postgre console: ```psql -d db_name```
-
-Create a new Role (in the postgre unix user): ```createuser --interactive```
-
-Create a OS user for a Role: ```sudo adduser user_name```
-
-Create a database (in the postgre unix user): ```createdb db_name```
-
-Enter Homestead postgre: ```psql -h 192.168.33.10 -U postgres -W``` pass: secret
+Log into postgre special unix account: ```sudo -i -u postgres```  
+Enter postgre console (always in the postgre unix user): ```psql```  
+Enter postgre console: ```psql -d db_name```  
+Create a new Role (in the postgre unix user): ```createuser --interactive```  
+Create a OS user for a Role: ```sudo adduser user_name```  
+Create a database (in the postgre unix user): ```createdb db_name```  
+Enter Homestead postgre: ```psql -h 192.168.33.10 -U postgres -W``` pass: secret  
 
 # Postgre Console Commands
 
-List databases: ```\l```
-
-Go to database: ```\c database_name```
-
-List schemas: ```\dn```
-
-Set schema: ```SET search_path = scheme_name_1, scheme_name_2;```
-
-List tables: ```\d```
-
-Get information about user logged and currently database: ```\conninfo```
-
-Delete schema: ```DROP schema scheme_name CASCADE;```
-
+List databases: ```\l```  
+Go to database: ```\c database_name```  
+List schemas: ```\dn```  
+Set schema: ```SET search_path = scheme_name_1, scheme_name_2;```  
+List tables: ```\d```  
+Get information about user logged and currently database: ```\conninfo```  
+Delete schema: ```DROP schema scheme_name CASCADE;```  
 Create schema: ```CREATE SCHEMA schema_name;```
+
+# About Sequence
+Exibir todas as sequences: ```\ds```  
+Último valor: ```SELECT last_value FROM schema_name.tabla_name_id_seq;```  
+Alterar Sequence ```ALTER SEQUENCE schema_name.tabla_name_id_seq RESTART WITH 1;```  
+
 
 # File config
 
