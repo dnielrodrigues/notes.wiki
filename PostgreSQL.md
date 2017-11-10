@@ -28,9 +28,9 @@ Delete schema: ```DROP schema scheme_name CASCADE;```
 Create schema: ```CREATE SCHEMA schema_name;```
 
 # About Sequence
-Exibir todas as sequences: ```\ds```  
-Último valor: ```SELECT last_value FROM schema_name.tabla_name_id_seq;```  
-Alterar Sequence ```ALTER SEQUENCE schema_name.tabla_name_id_seq RESTART WITH 1;```  
+Show sequences: ```\ds```  
+Last Value: ```SELECT last_value FROM schema_name.tabla_name_id_seq;```  
+Change Sequence ```ALTER SEQUENCE schema_name.tabla_name_id_seq RESTART WITH 1;```  
 
 
 # File config
